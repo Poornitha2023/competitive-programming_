@@ -11,7 +11,7 @@ Synced automatically by SolveBase.
 
 ## Codeforces
 
-Solutions by [Codeforces](https://codeforces.com/profile/), organized by difficulty rating.
+Solutions by [ypoornitha](https://codeforces.com/profile/ypoornitha), organized by difficulty rating.
 
 **Solved: 0**
 
