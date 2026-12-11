@@ -7,11 +7,11 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 3**
+**Total solved: 15**
 
 ## Codeforces
 
-Solutions by [ypoornitha](https://codeforces.com/profile/ypoornitha), organized by difficulty rating.
+Solutions by [Codeforces](https://codeforces.com/profile/), organized by difficulty rating.
 
 **Solved: 0**
 
@@ -24,12 +24,19 @@ Solutions by [ypoornitha](https://codeforces.com/profile/ypoornitha), organized 
 
 Solutions organized by primary topic folder.
 
-**Solved: 2**
+**Solved: 14**
 
 | Topic | Solved |
 | --- | --- |
+| [array](./leetcode/array) | 2 |
 | [backtracking](./leetcode/backtracking) | 1 |
+| [binary-search](./leetcode/binary-search) | 2 |
+| [dynamic-programming](./leetcode/dynamic-programming) | 2 |
 | [hash-table](./leetcode/hash-table) | 1 |
+| [stack](./leetcode/stack) | 1 |
+| [string](./leetcode/string) | 1 |
+| [tree](./leetcode/tree) | 2 |
+| [two-pointers](./leetcode/two-pointers) | 2 |
 
 
 ## CSES
