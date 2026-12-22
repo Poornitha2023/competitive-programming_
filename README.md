@@ -7,7 +7,7 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 14**
+**Total solved: 15**
 
 ## Codeforces
 
@@ -24,7 +24,7 @@ Solutions by [ypoornitha](https://codeforces.com/profile/ypoornitha), organized 
 
 Solutions organized by primary topic folder.
 
-**Solved: 10**
+**Solved: 11**
 
 | Topic | Solved |
 | --- | --- |
@@ -32,6 +32,7 @@ Solutions organized by primary topic folder.
 | [binary-search](./leetcode/binary-search) | 2 |
 | [database](./leetcode/database) | 1 |
 | [hash-table](./leetcode/hash-table) | 3 |
+| [math](./leetcode/math) | 1 |
 | [misc](./leetcode/misc) | 1 |
 | [sliding-window](./leetcode/sliding-window) | 1 |
 | [two-pointers](./leetcode/two-pointers) | 1 |
