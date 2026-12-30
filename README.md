@@ -7,11 +7,11 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 31**
+**Total solved: 43**
 
 ## Codeforces
 
-Solutions by [ypoornitha](https://codeforces.com/profile/ypoornitha), organized by difficulty rating.
+Solutions by [Codeforces](https://codeforces.com/profile/), organized by difficulty rating.
 
 **Solved: 0**
 
@@ -24,22 +24,26 @@ Solutions by [ypoornitha](https://codeforces.com/profile/ypoornitha), organized 
 
 Solutions organized by primary topic folder.
 
-**Solved: 20**
+**Solved: 42**
 
 | Topic | Solved |
 | --- | --- |
-| [backtracking](./leetcode/backtracking) | 1 |
+| [array](./leetcode/array) | 3 |
+| [backtracking](./leetcode/backtracking) | 2 |
 | [binary-search](./leetcode/binary-search) | 2 |
-| [bit-manipulation](./leetcode/bit-manipulation) | 1 |
+| [bit-manipulation](./leetcode/bit-manipulation) | 2 |
 | [breadth-first-search](./leetcode/breadth-first-search) | 1 |
-| [database](./leetcode/database) | 1 |
-| [hash-table](./leetcode/hash-table) | 4 |
+| [database](./leetcode/database) | 9 |
+| [dynamic-programming](./leetcode/dynamic-programming) | 3 |
+| [hash-table](./leetcode/hash-table) | 3 |
 | [heap-priority-queue](./leetcode/heap-priority-queue) | 1 |
-| [math](./leetcode/math) | 2 |
-| [misc](./leetcode/misc) | 3 |
+| [math](./leetcode/math) | 4 |
+| [misc](./leetcode/misc) | 1 |
 | [sliding-window](./leetcode/sliding-window) | 1 |
-| [string](./leetcode/string) | 1 |
-| [two-pointers](./leetcode/two-pointers) | 2 |
+| [stack](./leetcode/stack) | 1 |
+| [string](./leetcode/string) | 2 |
+| [tree](./leetcode/tree) | 2 |
+| [two-pointers](./leetcode/two-pointers) | 5 |
 
 
 ## CSES
@@ -57,11 +61,11 @@ Solutions from the CSES Problem Set, organized by section.
 
 Solutions organized by difficulty rating.
 
-**Solved: 11**
+**Solved: 1**
 
 | Difficulty | Solved |
 | --- | --- |
-| [Unrated](./codechef/Unrated) | 11 |
+| [Unrated](./codechef/Unrated) | 1 |
 
 
 ## GeeksforGeeks
